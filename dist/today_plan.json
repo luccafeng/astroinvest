@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-11-28T19:34:17.025375+00:00",
+  "timestamp": "2026-11-29T19:57:43.317995+00:00",
   "btc": {
-    "price": 59347.1,
-    "rsi": 29.98527657953035,
-    "ma50": 73521.616,
-    "ma200": 71685.918,
+    "price": 60475.0,
+    "rsi": 34.038636830508906,
+    "ma50": 73065.786,
+    "ma200": 71585.011,
     "regime": "NEUTRAL",
     "bull_score": 2,
     "bear_score": 2,
-    "long_score": 3,
+    "long_score": 2,
     "short_score": 2,
     "breakout_20d": false,
     "breakout_55d": false,
@@ -27,19 +27,19 @@
     "reason": "Regime is transitioning - dont fight it | Consider funding rate carry (market-neutral)"
   },
   "eth": {
-    "price": 1645.22,
-    "rsi": 29.960160194860165,
-    "ma50": 2127.701,
-    "ma200": 2102.2766,
+    "price": 1669.24,
+    "rsi": 32.35858885164029,
+    "ma50": 2110.6632,
+    "ma200": 2099.20475,
     "regime": "NEUTRAL",
     "bull_score": 2,
     "bear_score": 2,
-    "long_score": 3,
+    "long_score": 2,
     "short_score": 2,
     "breakout_20d": false,
     "breakout_55d": false,
-    "breakdown_20d": true,
-    "breakdown_55d": true,
+    "breakdown_20d": false,
+    "breakdown_55d": false,
     "asset": "ETH",
     "action": "FLAT or CARRY (NEUTRAL regime)",
     "side": null,
@@ -55,7 +55,7 @@
   "risk": {
     "severity": 3,
     "action": "TRADE_NORMAL_WIDER_STOPS",
-    "sentiment": -21
+    "sentiment": -20
   },
   "events": [
     {
@@ -70,7 +70,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": 5.9,
-    "fng": 10
+    "funding_annualized_pct": 7.4,
+    "fng": 11
   }
 }
