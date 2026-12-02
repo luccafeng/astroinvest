@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-01T01:07:39.641906+00:00",
+  "timestamp": "2026-12-02T10:09:35.585323+00:00",
   "btc": {
-    "price": 59445.8,
-    "rsi": 32.385524648631076,
-    "ma50": 72568.8,
-    "ma200": 71478.5735,
+    "price": 59627.4,
+    "rsi": 35.25530527621507,
+    "ma50": 72124.428,
+    "ma200": 71393.448,
     "regime": "NEUTRAL",
     "bull_score": 2,
     "bear_score": 2,
@@ -27,10 +27,10 @@
     "reason": "Regime is transitioning - dont fight it | Consider funding rate carry (market-neutral)"
   },
   "eth": {
-    "price": 1661.2,
-    "rsi": 33.14726570686446,
-    "ma50": 2092.5888,
-    "ma200": 2096.2229500000003,
+    "price": 1666.39,
+    "rsi": 35.22951587757552,
+    "ma50": 2076.3472,
+    "ma200": 2093.8442999999997,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
@@ -53,15 +53,20 @@
     "reason": "BEAR regime but short_score=3"
   },
   "risk": {
-    "severity": 1,
+    "severity": 0,
     "action": "TRADE_NORMAL",
-    "sentiment": -8
+    "sentiment": -5
   },
   "events": [
     {
       "date": "2026-12-04",
       "name": "US NFP",
       "impact": 7
+    },
+    {
+      "date": "2026-12-09",
+      "name": "FOMC Rate Decision",
+      "impact": 10
     }
   ],
   "macro_bias": {
@@ -70,7 +75,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": -0.9,
+    "funding_annualized_pct": 7.4,
     "fng": 12
   }
 }
