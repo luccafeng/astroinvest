@@ -1,40 +1,40 @@
 {
-  "timestamp": "2026-12-03T14:31:25.255898+00:00",
+  "timestamp": "2026-12-04T20:20:42.820356+00:00",
   "btc": {
-    "price": 53362.5,
-    "rsi": 25.951432896657323,
-    "ma50": 71560.232,
-    "ma200": 71270.422,
-    "regime": "NEUTRAL",
-    "bull_score": 2,
-    "bear_score": 2,
-    "long_score": 3,
-    "short_score": 2,
+    "price": 48356.3,
+    "rsi": 20.913222914466843,
+    "ma50": 70301.256,
+    "ma200": 71009.8115,
+    "regime": "BEAR",
+    "bull_score": 0,
+    "bear_score": 4,
+    "long_score": 1,
+    "short_score": 4,
     "breakout_20d": false,
     "breakout_55d": false,
     "breakdown_20d": true,
     "breakdown_55d": true,
     "asset": "BTC",
-    "action": "FLAT or CARRY (NEUTRAL regime)",
-    "side": null,
-    "position_pct": 0.0,
-    "capital_usd": 0.0,
-    "units": 0.0,
-    "stop_price": null,
-    "stop_dist_pct": 0,
-    "max_risk_pct_of_account": 0.0,
-    "urgency": "Wait for clearer signals",
-    "reason": "Regime is transitioning - dont fight it | Consider funding rate carry (market-neutral)"
+    "action": "STRONG SHORT",
+    "side": "SHORT",
+    "position_pct": 0.2,
+    "capital_usd": 20000.0,
+    "units": 0.4135965737659829,
+    "stop_price": 54097.322519726535,
+    "stop_dist_pct": 0.11872336220361218,
+    "max_risk_pct_of_account": 2.374467244072244,
+    "urgency": "Enter today, but watch for short squeeze",
+    "reason": "55d low breakdown in BEAR regime + confluence \u22654"
   },
   "eth": {
-    "price": 1572.71,
-    "rsi": 30.231054867372407,
-    "ma50": 2059.2314,
-    "ma200": 2090.7839,
+    "price": 1537.64,
+    "rsi": 28.409950041978362,
+    "ma50": 2024.4624,
+    "ma200": 2085.3598,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
-    "long_score": 1,
+    "long_score": 2,
     "short_score": 3,
     "breakout_20d": false,
     "breakout_55d": false,
@@ -53,9 +53,9 @@
     "reason": "BEAR regime but short_score=3"
   },
   "risk": {
-    "severity": 3,
-    "action": "TRADE_NORMAL_WIDER_STOPS",
-    "sentiment": -22
+    "severity": 1,
+    "action": "TRADE_NORMAL",
+    "sentiment": -9
   },
   "events": [
     {
@@ -80,7 +80,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": 1.3,
-    "fng": 13
+    "funding_annualized_pct": 11.0,
+    "fng": 6
   }
 }
