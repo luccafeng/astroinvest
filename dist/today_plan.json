@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-06T19:53:20.959711+00:00",
+  "timestamp": "2026-12-08T01:19:11.094963+00:00",
   "btc": {
-    "price": 46753.4,
-    "rsi": 27.976779455298356,
-    "ma50": 68792.39,
-    "ma200": 70671.6135,
+    "price": 47044.9,
+    "rsi": 29.345168503866347,
+    "ma50": 68111.72200000001,
+    "ma200": 70527.1655,
     "regime": "BEAR",
     "bull_score": 0,
     "bear_score": 4,
@@ -19,18 +19,18 @@
     "side": "SHORT",
     "position_pct": 0.06,
     "capital_usd": 6000.0,
-    "units": 0.12833291268656397,
-    "stop_price": 53766.409999999996,
+    "units": 0.1275377352274104,
+    "stop_price": 54101.634999999995,
     "stop_dist_pct": 0.15,
     "max_risk_pct_of_account": 0.8999999999999999,
     "urgency": "Wait for clearer signals",
     "reason": "Good short confluence; await breakdown"
   },
   "eth": {
-    "price": 1455.2,
-    "rsi": 34.10119009676096,
-    "ma50": 1981.4980000000003,
-    "ma200": 2077.2228,
+    "price": 1438.07,
+    "rsi": 33.989344085565335,
+    "ma50": 1962.729,
+    "ma200": 2073.9047499999997,
     "regime": "BEAR",
     "bull_score": 0,
     "bear_score": 4,
@@ -45,17 +45,17 @@
     "side": "SHORT",
     "position_pct": 0.06,
     "capital_usd": 6000.0,
-    "units": 4.123144584936778,
-    "stop_price": 1600.7200000000003,
+    "units": 4.17225865222138,
+    "stop_price": 1581.877,
     "stop_dist_pct": 0.1,
     "max_risk_pct_of_account": 0.6,
     "urgency": "Wait for clearer signals",
     "reason": "Good short confluence; await breakdown"
   },
   "risk": {
-    "severity": 5,
-    "action": "REDUCE_SIZE_50",
-    "sentiment": -31
+    "severity": 3,
+    "action": "TRADE_NORMAL_WIDER_STOPS",
+    "sentiment": -9
   },
   "events": [
     {
@@ -75,7 +75,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": -0.5,
-    "fng": 8
+    "funding_annualized_pct": -0.4,
+    "fng": 7
   }
 }
