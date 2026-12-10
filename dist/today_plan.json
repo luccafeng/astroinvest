@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-08T23:08:10.022840+00:00",
+  "timestamp": "2026-12-10T02:26:14.029136+00:00",
   "btc": {
-    "price": 47412.6,
-    "rsi": 31.176355013717497,
-    "ma50": 67394.454,
-    "ma200": 70383.2925,
+    "price": 48914.4,
+    "rsi": 35.815470903676754,
+    "ma50": 66745.26400000001,
+    "ma200": 70261.80399999999,
     "regime": "BEAR",
     "bull_score": 0,
     "bear_score": 4,
@@ -19,50 +19,45 @@
     "side": "SHORT",
     "position_pct": 0.06,
     "capital_usd": 6000.0,
-    "units": 0.1265486389693879,
-    "stop_price": 54524.48999999999,
+    "units": 0.12266326480545606,
+    "stop_price": 56251.56,
     "stop_dist_pct": 0.15,
     "max_risk_pct_of_account": 0.8999999999999999,
     "urgency": "Wait for clearer signals",
     "reason": "Good short confluence; await breakdown"
   },
   "eth": {
-    "price": 1431.2,
-    "rsi": 34.50853892473013,
-    "ma50": 1942.0041999999999,
-    "ma200": 2070.62875,
+    "price": 1479.63,
+    "rsi": 38.98119299925365,
+    "ma50": 1923.2618,
+    "ma200": 2068.02675,
     "regime": "BEAR",
-    "bull_score": 0,
-    "bear_score": 4,
-    "long_score": 0,
-    "short_score": 4,
+    "bull_score": 1,
+    "bear_score": 3,
+    "long_score": 1,
+    "short_score": 3,
     "breakout_20d": false,
     "breakout_55d": false,
     "breakdown_20d": false,
     "breakdown_55d": false,
     "asset": "ETH",
-    "action": "STARTER SHORT",
-    "side": "SHORT",
-    "position_pct": 0.06,
-    "capital_usd": 6000.0,
-    "units": 4.192286193404136,
-    "stop_price": 1574.3200000000002,
-    "stop_dist_pct": 0.1,
-    "max_risk_pct_of_account": 0.6,
+    "action": "WAIT (BEAR regime, no entry)",
+    "side": null,
+    "position_pct": 0.0,
+    "capital_usd": 0.0,
+    "units": 0.0,
+    "stop_price": null,
+    "stop_dist_pct": 0,
+    "max_risk_pct_of_account": 0.0,
     "urgency": "Wait for clearer signals",
-    "reason": "Good short confluence; await breakdown"
+    "reason": "BEAR regime but short_score=3"
   },
   "risk": {
-    "severity": 10,
+    "severity": 8,
     "action": "EXIT_ALL",
-    "sentiment": -12
+    "sentiment": -9
   },
   "events": [
-    {
-      "date": "2026-12-09",
-      "name": "FOMC Rate Decision",
-      "impact": 10
-    },
     {
       "date": "2026-12-10",
       "name": "US CPI Release",
@@ -75,7 +70,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": -0.5,
-    "fng": 7
+    "funding_annualized_pct": -4.5,
+    "fng": 5
   }
 }
