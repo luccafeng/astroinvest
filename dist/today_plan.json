@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-10T02:26:14.029136+00:00",
+  "timestamp": "2026-12-11T05:20:29.939953+00:00",
   "btc": {
-    "price": 48914.4,
-    "rsi": 35.815470903676754,
-    "ma50": 66745.26400000001,
-    "ma200": 70261.80399999999,
+    "price": 46754.3,
+    "rsi": 33.54196932071868,
+    "ma50": 66013.414,
+    "ma200": 70099.091,
     "regime": "BEAR",
     "bull_score": 0,
     "bear_score": 4,
@@ -19,18 +19,18 @@
     "side": "SHORT",
     "position_pct": 0.06,
     "capital_usd": 6000.0,
-    "units": 0.12266326480545606,
-    "stop_price": 56251.56,
+    "units": 0.12833044233364632,
+    "stop_price": 53767.445,
     "stop_dist_pct": 0.15,
     "max_risk_pct_of_account": 0.8999999999999999,
     "urgency": "Wait for clearer signals",
     "reason": "Good short confluence; await breakdown"
   },
   "eth": {
-    "price": 1479.63,
-    "rsi": 38.98119299925365,
-    "ma50": 1923.2618,
-    "ma200": 2068.02675,
+    "price": 1449.74,
+    "rsi": 37.75498259875813,
+    "ma50": 1903.8302,
+    "ma200": 2064.5284,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
@@ -53,24 +53,18 @@
     "reason": "BEAR regime but short_score=3"
   },
   "risk": {
-    "severity": 8,
-    "action": "EXIT_ALL",
-    "sentiment": -9
+    "severity": 1,
+    "action": "TRADE_NORMAL",
+    "sentiment": -7
   },
-  "events": [
-    {
-      "date": "2026-12-10",
-      "name": "US CPI Release",
-      "impact": 9
-    }
-  ],
+  "events": [],
   "macro_bias": {
     "total_score": 1.0,
     "direction": "NEUTRAL",
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": -4.5,
+    "funding_annualized_pct": 5.6,
     "fng": 5
   }
 }
