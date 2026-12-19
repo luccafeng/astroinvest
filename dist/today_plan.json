@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-18T17:25:06.042808+00:00",
+  "timestamp": "2026-12-19T16:33:03.178170+00:00",
   "btc": {
-    "price": 45436.3,
-    "rsi": 36.51117830509259,
-    "ma50": 60496.442,
-    "ma200": 69011.9775,
+    "price": 47200.3,
+    "rsi": 40.70301667484409,
+    "ma50": 59925.508,
+    "ma200": 68926.6495,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
@@ -27,10 +27,10 @@
     "reason": "BEAR regime but short_score=3"
   },
   "eth": {
-    "price": 1489.21,
-    "rsi": 45.2845343760496,
-    "ma50": 1761.6644000000001,
-    "ma200": 2041.7980000000002,
+    "price": 1561.34,
+    "rsi": 49.68660895344353,
+    "ma50": 1749.3846000000003,
+    "ma200": 2040.7919,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
@@ -53,9 +53,9 @@
     "reason": "BEAR regime but short_score=3"
   },
   "risk": {
-    "severity": 3,
-    "action": "TRADE_NORMAL_WIDER_STOPS",
-    "sentiment": -13
+    "severity": 0,
+    "action": "TRADE_NORMAL",
+    "sentiment": -4
   },
   "events": [],
   "macro_bias": {
@@ -64,7 +64,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": 5.2,
-    "fng": 10
+    "funding_annualized_pct": 5.6,
+    "fng": 12
   }
 }
