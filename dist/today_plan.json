@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01T19:28:30.669109+00:00",
+  "timestamp": "2027-01-02T17:55:10.774645+00:00",
   "btc": {
-    "price": 49078.1,
-    "rsi": 47.81055633452968,
-    "ma50": 52880.03599999999,
-    "ma200": 67955.259,
+    "price": 47314.8,
+    "rsi": 43.38029441707056,
+    "ma50": 52468.698,
+    "ma200": 67852.3615,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
@@ -27,10 +27,10 @@
     "reason": "BEAR regime but short_score=3"
   },
   "eth": {
-    "price": 1612.39,
-    "rsi": 54.53477421735997,
-    "ma50": 1586.1952,
-    "ma200": 2033.0216999999998,
+    "price": 1510.93,
+    "rsi": 45.97805334366639,
+    "ma50": 1577.279,
+    "ma200": 2031.1326000000001,
     "regime": "BEAR",
     "bull_score": 1,
     "bear_score": 3,
@@ -55,7 +55,7 @@
   "risk": {
     "severity": 3,
     "action": "TRADE_NORMAL_WIDER_STOPS",
-    "sentiment": -17
+    "sentiment": -15
   },
   "events": [],
   "macro_bias": {
@@ -64,7 +64,7 @@
     "confidence": "MODERATE",
     "etf_sum_7d_musd": null,
     "etf_score": 0.0,
-    "funding_annualized_pct": 4.4,
-    "fng": 19
+    "funding_annualized_pct": -0.8,
+    "fng": 12
   }
 }
